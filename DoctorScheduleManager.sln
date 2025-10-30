@@ -1,0 +1,49 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DoctorScheduleManager.Api", "DoctorScheduleManager.Api\DoctorScheduleManager.Api.csproj", "{2EEA2845-F6D4-4F2D-AB19-A065C8505DF8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DoctorScheduleManager.Entities", "DoctorScheduleManager.Entities\DoctorScheduleManager.Entities.csproj", "{F5D2C726-1B6A-4801-B6A6-8B7A07E5D853}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DoctorScheduleManager.Repository", "DoctorScheduleManager.Repository\DoctorScheduleManager.Repository.csproj", "{43DF9C7A-D8EB-4493-A9BA-8CDB71818AE1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DoctorScheduleManager.Service", "DoctorScheduleManager.Service\DoctorScheduleManager.Service.csproj", "{E8C677CF-CB69-43B9-9129-E6A1B340540F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DoctorScheduleManager.Tests", "DoctorScheduleManager.Tests\DoctorScheduleManager.Tests.csproj", "{CE8C87B4-5213-4B81-A104-BC7BBFDBF801}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2EEA2845-F6D4-4F2D-AB19-A065C8505DF8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2EEA2845-F6D4-4F2D-AB19-A065C8505DF8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2EEA2845-F6D4-4F2D-AB19-A065C8505DF8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2EEA2845-F6D4-4F2D-AB19-A065C8505DF8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F5D2C726-1B6A-4801-B6A6-8B7A07E5D853}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F5D2C726-1B6A-4801-B6A6-8B7A07E5D853}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F5D2C726-1B6A-4801-B6A6-8B7A07E5D853}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F5D2C726-1B6A-4801-B6A6-8B7A07E5D853}.Release|Any CPU.Build.0 = Release|Any CPU
+		{43DF9C7A-D8EB-4493-A9BA-8CDB71818AE1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{43DF9C7A-D8EB-4493-A9BA-8CDB71818AE1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{43DF9C7A-D8EB-4493-A9BA-8CDB71818AE1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{43DF9C7A-D8EB-4493-A9BA-8CDB71818AE1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E8C677CF-CB69-43B9-9129-E6A1B340540F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E8C677CF-CB69-43B9-9129-E6A1B340540F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E8C677CF-CB69-43B9-9129-E6A1B340540F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E8C677CF-CB69-43B9-9129-E6A1B340540F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CE8C87B4-5213-4B81-A104-BC7BBFDBF801}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CE8C87B4-5213-4B81-A104-BC7BBFDBF801}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CE8C87B4-5213-4B81-A104-BC7BBFDBF801}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CE8C87B4-5213-4B81-A104-BC7BBFDBF801}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {122701C2-BF0D-4A58-AFCB-8630564073C1}
+	EndGlobalSection
+EndGlobal
